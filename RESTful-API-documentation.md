@@ -185,6 +185,7 @@ include?: Relationship[] - Relationship to include. `?include[]=children&include
 compact?: boolean - Make the data payload compact: [['YYYY-MM-DD', cases, deaths, recovered], ...]
 ```
 
+**Response to `/places/china/data`**.
 ```
 {
     "data": [
@@ -202,5 +203,16 @@ compact?: boolean - Make the data payload compact: [['YYYY-MM-DD', cases, deaths
         },
         ...
     ]
+}
+```
+
+**Response to `/places/china/data?compact=true`**.
+```
+{
+    "data": [
+        ["2020-01-22", 548, 17, 28],
+        ["2020-01-23", 693, 20, 31],
+        ...
+     ]
 }
 ```
